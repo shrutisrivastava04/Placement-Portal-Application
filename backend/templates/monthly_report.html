@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Placement Report</title>
+</head>
+
+<body>
+
+<h2> Monthly Placement Report </h2>
+<p> Total Placements: {{ total }} </p>
+<table border="1" cellpadding="8">
+
+<tr>
+    <th>Student</th>
+    <th>Company</th>
+    <th>Job</th>
+    <th>Salary</th>
+</tr>
+
+{% for p in placements %}
+
+<tr>
+    <td>{{ p.student.student_name }}</td>
+    <td>{{ p.company.company_name }}</td>
+    <td>{{ p.job_position.job_title }}</td>
+    <td>{{ p.salary }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+
+</html>
